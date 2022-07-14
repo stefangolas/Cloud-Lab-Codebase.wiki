@@ -1,6 +1,8 @@
 Welcome to the Cloud-Lab-Codebase wiki!
 
-Here is documentation on the concepts driving the cloud lab.
+Here is documentation to help you use the cloud lab.
+
+**Getting Started**
 
 **Constellation API**
 
