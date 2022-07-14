@@ -10,14 +10,13 @@ Here is documentation to help you use the cloud lab.
 
 **Training Videos** </p>
 
-[Link to Dropbox](https://www.dropbox.com/sh/jt67anz8fiarrdx/AACHKx4phU7vqXmE3hfFqJYya?dl=0)
+Please reference the pre-recorded training videos here. Note that a timestamped transcript is also provided so that you can look up specific sections you'd like to watch. [Link to Dropbox](https://www.dropbox.com/sh/jt67anz8fiarrdx/AACHKx4phU7vqXmE3hfFqJYya?dl=0)
+
+**What instruments are available?** </p>
+You can reference the [instrument list online](https://www.emeraldcloudlab.com/instrumentation/) online, as well as a more [more detailed catalog of instruments](https://www.emeraldcloudlab.com/ecl_catalog.pdf).
 
 
 **Code Samples**
-
-**Instrument List**
-
-**Instrument Catalog**
 
 **Sharing code**
 
