@@ -14,3 +14,6 @@ Here is documentation on the concepts driving the cloud lab.
 * File a trouble-shooting report
 * Order samples
 * 
+
+**Common Problems:**
+* Samples Out returned 0 uL
