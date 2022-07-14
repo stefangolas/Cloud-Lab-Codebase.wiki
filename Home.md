@@ -7,3 +7,10 @@ Here is documentation on the concepts driving the cloud lab.
 **Training Videos**
 
 **Code samples**
+
+**Instrument List**
+
+**How to:**
+* File a trouble-shooting report
+* Order samples
+* 
