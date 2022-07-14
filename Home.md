@@ -4,9 +4,13 @@ Here is documentation to help you use the cloud lab.
 
 **Getting Started**
 
+**Concepts & Important Functions**
+
 **Constellation API**
 
 **Training Videos**
+https://www.dropbox.com/sh/jt67anz8fiarrdx/AACHKx4phU7vqXmE3hfFqJYya?dl=0
+
 
 **Code Samples**
 
