@@ -18,7 +18,8 @@ You can reference the [instrument list online](https://www.emeraldcloudlab.com/i
 
 **Code Samples**
 
-**Sharing code**
+**Sharing code** </p>
+https://thebioautomat-dut7619.slack.com/files/U03E84SKZQ8/F03PJN7KV3M/untitled.nb
 
 **How to:**
 * File a troubleshooting report
