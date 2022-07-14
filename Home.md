@@ -9,7 +9,8 @@ Here is documentation to help you use the cloud lab.
 **Constellation API**
 
 **Training Videos** </p>
-https://www.dropbox.com/sh/jt67anz8fiarrdx/AACHKx4phU7vqXmE3hfFqJYya?dl=0
+
+[Link to Dropbox](https://www.dropbox.com/sh/jt67anz8fiarrdx/AACHKx4phU7vqXmE3hfFqJYya?dl=0)
 
 
 **Code Samples**
