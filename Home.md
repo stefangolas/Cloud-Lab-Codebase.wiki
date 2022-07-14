@@ -19,6 +19,8 @@ Here is documentation to help you use the cloud lab.
 
 **Instrument Catalog**
 
+**Sharing code**
+
 **How to:**
 * File a troubleshooting report
 * Order samples
