@@ -8,12 +8,12 @@ Here is documentation to help you use the cloud lab.
 
 **Training Videos**
 
-**Code samples**
+**Code Samples**
 
 **Instrument List**
 
 **How to:**
-* File a trouble-shooting report
+* File a troubleshooting report
 * Order samples
 * 
 
