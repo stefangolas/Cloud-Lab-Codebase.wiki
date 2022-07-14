@@ -4,7 +4,7 @@ Here is documentation to help you use the cloud lab.
 
 **Getting Started**
 
-**Concepts & Important Functions**
+**Key Concepts**
 
 **Constellation API**
 
