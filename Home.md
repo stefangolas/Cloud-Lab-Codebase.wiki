@@ -16,13 +16,15 @@ Please reference the pre-recorded training videos here. Note that a timestamped 
 You can reference the [instrument list online](https://www.emeraldcloudlab.com/instrumentation/) online, as well as a more [more detailed catalog of instruments](https://www.emeraldcloudlab.com/ecl_catalog.pdf). </p>
 
 **How do you order IDT oligos?** </p>
-Go to IDT's website and create a cart as usual, selecting "LabReady" for all your oligos. Click on your cart. Press "Email Cart/Quote." Check "Email Quote" and send to your Emerald ordering rep (contact Erika or Stefan for email address). Follow up with a email, and the ordering rep will palace the order and give you the order number. Use the order number to register your oligo order using "OrderLabReadyIDTOligo" or similar. This will create a shorthand name with which you can refer to your oligos later. 
+Go to IDT's website and create a cart as usual, selecting "LabReady" for all your oligos. Click on your cart. Press "Email Cart/Quote." Check "Email Quote" and send to your Emerald ordering rep (contact Erika or Stefan for email address). Follow up with a email, and the ordering rep will palace the order and give you the order number. Use the order number to register your oligo order using `orderLabReadyIDTOligo` or similar; see [script here](https://github.com/stefangolas/Cloud-Lab-Codebase/blob/main/orderLabReadyIDTOligo.wl). This will create a shorthand name with which you can refer to your oligos later. 
 TODO you can configure your settings to notify you when materials arrive at the lab. You can put experiments in the queue that rely on oligos that have not yet arrived and they will automatically execute when oligos are on-site. </p>
 
 **Code Samples** </p>
 
 **Sharing code** </p>
+You can alternatively exchange code snippets directly in slack, and link to them like so: 
 https://thebioautomat-dut7619.slack.com/files/U03E84SKZQ8/F03PJN7KV3M/untitled.nb
+Note that our Github is currently public, but our slack is not, so this is an easy way to control permissions on your code.
 
 **How to:**
 * File a troubleshooting report
