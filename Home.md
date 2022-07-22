@@ -5,6 +5,17 @@ Here is documentation to help you use the cloud lab.
 ### Getting Started
 #### Shipping Samples
 
+```
+TubeNames = {"oligo_0001", "oligo_0002", "oligo_0003", "oligo_0004", "oligo_0005"};
+
+TubeContents = ConstantArray[Model[Sample, "Milli-Q water"], Length[TubeNames]];
+
+ShipToECL[TubeContents, TubeNames,
+ 	ContainerModel -> Model[Container, Vessel, "IDT 2ml Skirted Tube"],
+ 	StorageCondition -> Freezer
+ ];
+```
+
 #### Ordering Reagents
 
 #### Running Experiments
