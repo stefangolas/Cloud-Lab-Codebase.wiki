@@ -10,20 +10,20 @@ Here is documentation to help you use the cloud lab.
 [Constellation API Documentation](https://github.com/stefangolas/Cloud-Lab-Codebase/blob/main/docs/Constellation_API.pdf)
 Please reach out to Ben Kline (ben@emeraldcloudlab.com)
 
-**Training Videos** </p>
+**Training Videos** <br>
 Please reference the pre-recorded training videos here. Note that a timestamped transcript is also provided so that you can look up specific sections you'd like to watch. [Recordings and transcripts can be found here.](https://www.dropbox.com/sh/jt67anz8fiarrdx/AACHKx4phU7vqXmE3hfFqJYya?dl=0) </p>
 
-**What instruments are available?** </p>
+**What instruments are available?** <br>
 You can reference the [instrument list online](https://www.emeraldcloudlab.com/instrumentation/) online, as well as a more [more detailed catalog of instruments](https://www.emeraldcloudlab.com/ecl_catalog.pdf). 
 </p>
 
-**How do you order IDT oligos?** </p>
+**How do you order IDT oligos?** <br>
 Go to IDT's website and create a cart as usual, selecting "LabReady" for all your oligos. Click on your cart. Press "Email Cart/Quote." Check "Email Quote" and send to your Emerald ordering rep (contact Erika or Stefan for email address). Follow up with a email, and the ordering rep will palace the order and give you the order number. Use the order number to register your oligo order using `orderLabReadyIDTOligo` or similar; see [script here](https://github.com/stefangolas/Cloud-Lab-Codebase/blob/main/orderLabReadyIDTOligo.wl). This will create a shorthand name with which you can refer to your oligos later. 
 </p>
 
-**Code Samples** </p>
+**Code Samples** <br>
 
-**Sharing code** </p>
+**Sharing code** <br>
 Slack is very useful for sharing code snippets. [Follow this link](https://slack.com/help/articles/204145658-Create-or-paste-code-snippets-in-Slack) to learn how.
 
 You can alternatively exchange code snippets directly in slack, and link to them like so: 
