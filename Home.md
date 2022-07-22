@@ -2,7 +2,12 @@ Welcome to the Cloud-Lab-Codebase wiki!
 
 Here is documentation to help you use the cloud lab.
 
-**Getting Started**
+### Getting Started
+#### Shipping Samples
+
+#### Ordering Reagents
+
+#### Running Experiments
 
 **Key Concepts**
 
