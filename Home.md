@@ -22,6 +22,8 @@ Go to IDT's website and create a cart as usual, selecting "LabReady" for all you
 **Code Samples** </p>
 
 **Sharing code** </p>
+Slack is very useful for sharing code snippets. [Follow this link](https://slack.com/help/articles/204145658-Create-or-paste-code-snippets-in-Slack) to learn how.
+
 You can alternatively exchange code snippets directly in slack, and link to them like so: 
 https://thebioautomat-dut7619.slack.com/files/U03E84SKZQ8/F03PJN7KV3M/untitled.nb
 Note that our Github is currently public, but our slack is not, so this is an easy way to control permissions on your code.
