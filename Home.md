@@ -6,7 +6,7 @@ Here is documentation to help you use the cloud lab.
 
 **Key Concepts**
 
-**Constellation API**
+**Constellation API** </br>
 [Constellation API Documentation](https://github.com/stefangolas/Cloud-Lab-Codebase/blob/main/docs/Constellation_API.pdf)
 Please reach out to Ben Kline (ben@emeraldcloudlab.com)
 
