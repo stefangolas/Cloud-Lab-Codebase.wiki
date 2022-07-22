@@ -37,7 +37,7 @@ OrderSamples[ProductDefinition, 1]
 [Wolfran Language Guide](https://reference.wolfram.com/language/guide/LanguageOverview.html) <br></p>
 **Constellation API** <br>
 [Constellation API Documentation](https://github.com/stefangolas/Cloud-Lab-Codebase/blob/main/docs/Constellation_API.pdf)<br>
-Please reach out to Ben Kline (ben@emeraldcloudlab.com) if you need access to the repo.</p>
+Please reach out to Ben Kline (ben@emeraldcloudlab.com) if you need access to the repo.<br></p>
 
 **Training Videos** <br>
 Please reference the pre-recorded training videos here. Note that a timestamped transcript is also provided so that you can look up specific sections you'd like to watch. [Recordings and transcripts can be found here.](https://www.dropbox.com/sh/jt67anz8fiarrdx/AACHKx4phU7vqXmE3hfFqJYya?dl=0) </p>
