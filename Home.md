@@ -9,8 +9,6 @@ Here is documentation to help you use the cloud lab.
 
 #### Running Experiments
 
-**Key Concepts**
-
 ### Documentation
 
 **Constellation API** <br>
