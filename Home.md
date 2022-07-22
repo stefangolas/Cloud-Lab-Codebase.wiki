@@ -33,8 +33,8 @@ OrderSamples[ProductDefinition, 1]
 
 ### Documentation
 
-**Wolfram Language Guide**
-[Wolfran Language Guide](https://reference.wolfram.com/language/guide/LanguageOverview.html)
+**Wolfram Language Guide**<br>
+[Wolfran Language Guide](https://reference.wolfram.com/language/guide/LanguageOverview.html) <br>
 **Constellation API** <br>
 [Constellation API Documentation](https://github.com/stefangolas/Cloud-Lab-Codebase/blob/main/docs/Constellation_API.pdf)<br>
 Please reach out to Ben Kline (ben@emeraldcloudlab.com) if you need access to the repo.
