@@ -2,6 +2,9 @@ First, install VS Code [here](https://code.visualstudio.com/download)
 
 Next, follow [these](https://github.com/WolframResearch/vscode-wolfram) instructions to install the Wolfram syntax highlighting package in VS Code.
 
+Now you will be able to use the .wl ending to specify Wolfram syntax highlighting. From here, you can edit code to then paste into the Command Center.
+
+### Syntax highlighting instructions
 <!--  filter me START -->
 Install the Wolfram Language extension from the [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=WolframResearch.wolfram).
 
@@ -29,4 +32,3 @@ Test this by typing this into a new `.wl` file and saving it:
 Which[a, b, a, b]
 
 
-Now you will be able to use the .wl ending to specify Wolfram syntax highlighting.
